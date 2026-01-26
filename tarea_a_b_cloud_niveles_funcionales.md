@@ -25,19 +25,20 @@ Incluye un diagrama (ASCII/Mermaid/imagen) y una explicación breve.
 # Diagrama de flujo
 
 flowchart TD
-    A[Inicio del proyecto] --> B[Diagnóstico de la empresa<br/>- Tipo de empresa<br/>- Clientes<br/>- Nivel digital actual]
-    B --> C[Definir objetivos digitales<br/>- Captar clientes<br/>- Mostrar proyectos<br/>- Mejorar imagen]
-    C --> D[Contratar dominio y hosting]
+    A[Inicio del proyecto] --> B[Analizar la empresa<br/>- Qué tipo de empresa es<br/>- A qué clientes va dirigida<br/>- Qué uso hace de  la tecnología]
+    B --> C[Decidir qué se quiere conseguir<br/>- Conseguir más clientes<br/>- Enseñar trabajos realizados<br/>- Dar una mejor imagen]
+    C --> D[Comprar dominio y hosting]
     D --> E[Instalar WordPress]
-    E --> F[Elegir tema profesional<br/>(responsive y visual)]
-    F --> G[Crear estructura web<br/>- Inicio<br/>- Servicios<br/>- Proyectos<br/>- Sobre nosotros<br/>- Contacto]
-    G --> H[Instalar plugins esenciales<br/>- Seguridad<br/>- SEO<br/>- Formularios<br/>- Copias de seguridad]
-    H --> I[Crear contenidos digitales<br/>- Textos profesionales<br/>- Fotos reales de obras<br/>- Casos de éxito]
-    I --> J[Optimización SEO local<br/>- Google Business Profile<br/>- Palabras clave locales]
-    J --> K[Integración de contacto<br/>- Formularios presupuesto<br/>- WhatsApp<br/>- Redes sociales]
-    K --> L[Publicación de la web]
-    L --> M[Mantenimiento y mejora continua<br/>- Actualizar proyectos<br/>- Seguridad<br/>- SEO]
-    M --> N[Fin / Ciclo]
+    E --> F[Elegir un diseño sencillo y profesional<br/>(que se vea bien en móvil)]
+    F --> G[Crear las páginas principales<br/>- Inicio<br/>- Servicios<br/>- Proyectos<br/>- Quiénes somos<br/>- Contacto]
+    G --> H[Añadir plugins necesarios<br/>- Seguridad<br/>- SEO<br/>- Formularios<br/>- Copias de seguridad]
+    H --> I[Subir contenido a la web<br/>- Textos explicativos<br/>- Fotos de obras<br/>- Ejemplos de trabajos]
+    I --> J[Mejorar la visibilidad en Google<br/>- Perfil de empresa<br/>- Palabras clave locales]
+    J --> K[Añadir formas de contacto<br/>- Formulario de presupuesto<br/>- WhatsApp<br/>- Redes sociales]
+    K --> L[Publicar la página web]
+    L --> M[Mantener la web actualizada<br/>- Nuevos proyectos<br/>- Seguridad<br/>- SEO]
+    M --> N[Fin / mejora continua]
+
 
 
 ### Explicación (8–12 líneas)
