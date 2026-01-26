@@ -20,7 +20,41 @@ Crea una tabla con 10 servicios reales. Incluye enlace oficial y justifica respo
 Incluye un diagrama (ASCII/Mermaid/imagen) y una explicación breve.
 
 ### Diagrama
-(Pega aquí el diagrama)
+# Digitalización de una empresa de construcción
+
+# Diagrama de flujo
+
+    A[Inicio] --> B[Diagnóstico de la empresa]
+
+    B --> C{Identificar áreas a digitalizar}
+
+    C -->|Administración| D[Digitalizar contabilidad y finanzas]
+    C -->|Obra| E[Digitalizar gestión de obras]
+    C -->|Compras| F[Digitalizar compras y almacén]
+    C -->|RRHH| G[Digitalizar recursos humanos]
+
+    D --> H[Seleccionar software ERP o contable]
+    E --> I[Seleccionar software de control de obra]
+    F --> J[Sistema de compras e inventarios]
+    G --> K[Sistema de RRHH]
+
+    H --> L[Capacitación del personal]
+    I --> L
+    J --> L
+    K --> L
+
+    L --> M[Integración de sistemas]
+    M --> N[Automatización de procesos]
+    N --> O[Monitoreo con KPIs]
+
+    O --> P{¿Resultados correctos?}
+
+    P -->|Sí| Q[Optimización continua]
+    P -->|No| R[Ajustes y mejoras]
+    R --> N
+
+    Q --> S[Empresa digitalizada]
+
 
 ### Explicación (8–12 líneas)
 (Describe el flujo front → API → BBDD/storage y dónde entra la cloud)
