@@ -24,85 +24,21 @@ Incluye un diagrama (ASCII/Mermaid/imagen) y una explicación breve.
 
 # Diagrama de flujo
 
-   ┌──────────────────────────────┐
-│ Diagnóstico de la empresa    │
-│ - Tipo de empresa            │
-│ - Clientes                   │
-│ - Nivel digital actual       │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Definir objetivos digitales  │
-│ - Captar clientes            │
-│ - Mostrar proyectos          │
-│ - Mejorar imagen             │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Contratar dominio y hosting  │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Instalar WordPress           │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Elegir tema profesional      │
-│ (responsive y visual)        │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Crear estructura web         │
-│ - Inicio                     │
-│ - Servicios                  │
-│ - Proyectos                  │
-│ - Sobre nosotros             │
-│ - Contacto                   │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Instalar plugins esenciales  │
-│ - Seguridad                  │
-│ - SEO                        │
-│ - Formularios                │
-│ - Copias de seguridad        │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Crear contenidos digitales   │
-│ - Textos profesionales       │
-│ - Fotos reales de obras      │
-│ - Casos de éxito             │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Optimización SEO local       │
-│ - Google Business Profile    │
-│ - Palabras clave locales     │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Integración de contacto      │
-│ - Formularios presupuesto    │
-│ - WhatsApp                   │
-│ - Redes sociales             │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Publicación de la web        │
-└──────────────┬───────────────┘
-               ↓
-┌──────────────────────────────┐
-│ Mantenimiento y mejora       │
-│ continua                     │
-│ - Actualizar proyectos       │
-│ - Seguridad                  │
-│ - SEO                        │
-└──────────────┴───────────────┘
-               ↓
-        ┌──────────────┐
-        │ Fin / Ciclo  │
-        └──────────────┘
+flowchart TD
+    A[Inicio del proyecto] --> B[Diagnóstico de la empresa<br/>- Tipo de empresa<br/>- Clientes<br/>- Nivel digital actual]
+    B --> C[Definir objetivos digitales<br/>- Captar clientes<br/>- Mostrar proyectos<br/>- Mejorar imagen]
+    C --> D[Contratar dominio y hosting]
+    D --> E[Instalar WordPress]
+    E --> F[Elegir tema profesional<br/>(responsive y visual)]
+    F --> G[Crear estructura web<br/>- Inicio<br/>- Servicios<br/>- Proyectos<br/>- Sobre nosotros<br/>- Contacto]
+    G --> H[Instalar plugins esenciales<br/>- Seguridad<br/>- SEO<br/>- Formularios<br/>- Copias de seguridad]
+    H --> I[Crear contenidos digitales<br/>- Textos profesionales<br/>- Fotos reales de obras<br/>- Casos de éxito]
+    I --> J[Optimización SEO local<br/>- Google Business Profile<br/>- Palabras clave locales]
+    J --> K[Integración de contacto<br/>- Formularios presupuesto<br/>- WhatsApp<br/>- Redes sociales]
+    K --> L[Publicación de la web]
+    L --> M[Mantenimiento y mejora continua<br/>- Actualizar proyectos<br/>- Seguridad<br/>- SEO]
+    M --> N[Fin / Ciclo]
+
 
 ### Explicación (8–12 líneas)
 (Describe el flujo front → API → BBDD/storage y dónde entra la cloud)
