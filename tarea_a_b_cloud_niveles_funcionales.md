@@ -24,46 +24,104 @@ Incluye un diagrama (ASCII/Mermaid/imagen) y una explicación breve.
 
 # Diagrama de flujo
 
-    A[Inicio] --> B[Diagnóstico de la empresa]
-
-    B --> C{Identificar áreas a digitalizar}
-
-    C -->|Administración| D[Digitalizar contabilidad y finanzas]
-    C -->|Obra| E[Digitalizar gestión de obras]
-    C -->|Compras| F[Digitalizar compras y almacén]
-    C -->|RRHH| G[Digitalizar recursos humanos]
-
-    D --> H[Seleccionar software ERP o contable]
-    E --> I[Seleccionar software de control de obra]
-    F --> J[Sistema de compras e inventarios]
-    G --> K[Sistema de RRHH]
-
-    H --> L[Capacitación del personal]
-    I --> L
-    J --> L
-    K --> L
-
-    L --> M[Integración de sistemas]
-    M --> N[Automatización de procesos]
-    N --> O[Monitoreo con KPIs]
-
-    O --> P{¿Resultados correctos?}
-
-    P -->|Sí| Q[Optimización continua]
-    P -->|No| R[Ajustes y mejoras]
-    R --> N
-
-    Q --> S[Empresa digitalizada]
-
+   ┌──────────────────────────────┐
+│ Diagnóstico de la empresa    │
+│ - Tipo de empresa            │
+│ - Clientes                   │
+│ - Nivel digital actual       │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Definir objetivos digitales  │
+│ - Captar clientes            │
+│ - Mostrar proyectos          │
+│ - Mejorar imagen             │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Contratar dominio y hosting  │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Instalar WordPress           │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Elegir tema profesional      │
+│ (responsive y visual)        │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Crear estructura web         │
+│ - Inicio                     │
+│ - Servicios                  │
+│ - Proyectos                  │
+│ - Sobre nosotros             │
+│ - Contacto                   │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Instalar plugins esenciales  │
+│ - Seguridad                  │
+│ - SEO                        │
+│ - Formularios                │
+│ - Copias de seguridad        │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Crear contenidos digitales   │
+│ - Textos profesionales       │
+│ - Fotos reales de obras      │
+│ - Casos de éxito             │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Optimización SEO local       │
+│ - Google Business Profile    │
+│ - Palabras clave locales     │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Integración de contacto      │
+│ - Formularios presupuesto    │
+│ - WhatsApp                   │
+│ - Redes sociales             │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Publicación de la web        │
+└──────────────┬───────────────┘
+               ↓
+┌──────────────────────────────┐
+│ Mantenimiento y mejora       │
+│ continua                     │
+│ - Actualizar proyectos       │
+│ - Seguridad                  │
+│ - SEO                        │
+└──────────────┴───────────────┘
+               ↓
+        ┌──────────────┐
+        │ Fin / Ciclo  │
+        └──────────────┘
 
 ### Explicación (8–12 líneas)
 (Describe el flujo front → API → BBDD/storage y dónde entra la cloud)
 
+El proceso comienza en el **frontend**, la web en WordPress donde el usuario navega y rellena formularios.
+La información enviada pasa al **backend/API**, que procesa y valida los datos.
+WordPress conecta el frontend con la **base de datos (BBDD)** MySQL.
+En la BBDD se almacenan clientes, contenidos y solicitudes.
+Las imágenes y documentos se guardan en **storage en la nube**.
+La **cloud** aloja web, base de datos y almacenamiento.
+Esto permite acceso remoto, escalabilidad y alta disponibilidad.
+También facilita seguridad, copias de seguridad y mantenimiento.
+
+
 ### Mapeo de funciones cloud a componentes (mínimo 3)
-- Procesamiento → …
-- Ejecución → …
-- Almacenamiento → …
-- Intercambio → … (opcional si ya tienes 3)
+- Procesamiento → Servidor cloud (hosting WordPress) que gestiona las peticiones, formularios y lógica del backend.
+- Ejecución → WordPress + PHP en la nube, donde se ejecutan plugins, temas y funciones de la web.
+- Almacenamiento → Base de datos MySQL y storage cloud para imágenes, documentos y copias de seguridad.
+- Intercambio → APIs y servicios cloud (correo, WhatsApp, formularios) para enviar y recibir información entre usuarios y sistemas.
 
 ## 📚 Fuentes (enlaces oficiales)
 (Enlaces oficiales usados en la tabla A y en la B)
